@@ -1,0 +1,11 @@
+[user]
+	name = Douglas Fanucchi
+	email = douglasfanucchi@gmail.com
+[alias]
+	c = git s add --all && git commit -m
+	s = git s status -s
+	l = git s log --pretty='%C(yellow)%h%d %C(cyan)%s - %C(white)%cn, %C(green)%cr'
+	ammend = git s add --all && git commit --amend --no-edit
+	count = git s shortlog -s --grep
+[push]
+	followTags=true
